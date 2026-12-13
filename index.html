@@ -1,1 +1,153 @@
-*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173b63">
+<title>مدرسة سراج التعليمية</title>
+<style>
+:root{--navy:#173b63;--blue:#245786;--gold:#e4b85e;--bg:#f3f6fa;--ink:#203247;--muted:#718096;--white:#fff;--line:#e4eaf1;--green:#26856b;--red:#c65353}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+header{background:linear-gradient(125deg,#173b63,#28618a);color:#fff;padding:22px max(18px,calc((100% - 1120px)/2));position:relative;overflow:hidden}
+header:after{content:"✦";position:absolute;left:8%;top:-25px;font-size:130px;color:#ffffff12}
+.brand{display:flex;align-items:center;gap:14px}.logo{width:58px;height:58px;border-radius:18px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-size:30px}
+h1{font-size:clamp(22px,4vw,32px);margin:0}header p{margin:4px 0 0;color:#e8f0f8}
+.wrap{max-width:1120px;margin:auto;padding:20px 16px 48px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+nav button,.btn{border:0;border-radius:12px;padding:10px 15px;background:#e5edf5;color:var(--navy);font-weight:bold;cursor:pointer;font-family:inherit}
+nav button.active,.btn.primary{background:var(--navy);color:#fff}button:hover{filter:brightness(.97)}
+.hero{background:linear-gradient(110deg,#fff,#f9f4e9);border:1px solid #eee3ca;border-radius:20px;padding:22px;margin-bottom:18px}
+.hero h2{margin:0 0 5px;color:var(--navy)}.hero p{margin:0;color:#65758a}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.stat,.panel,.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat strong{display:block;font-size:25px;color:var(--navy)}.stat span{color:var(--muted);font-size:13px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 12px}.section-title h2{margin:0;color:var(--navy);font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}
+.tile{cursor:pointer;text-align:center;transition:.15s}.tile:hover{border-color:#9bb5ce;transform:translateY(-2px)}.tile .emoji{font-size:32px}.tile h3{margin:5px 0;color:var(--navy);font-size:17px}.tile small{color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.toolbar input,.toolbar select,input,select,textarea{font:inherit}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d6e0ea;border-radius:11px;background:#fff;color:var(--ink)}
+.toolbar input{flex:1;min-width:180px}.toolbar select{width:auto;min-width:150px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin-bottom:12px}.field label{display:block;font-weight:bold;margin-bottom:5px;color:#40566d;font-size:14px}
+textarea{min-height:125px;resize:vertical}.hint{font-size:12px;color:var(--muted);margin-top:5px}
+.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;margin:10px 0}.item h3{margin:0 0 4px;color:var(--navy)}.meta{font-size:12px;color:var(--muted);margin-bottom:8px}.item p{white-space:pre-wrap;margin:8px 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.btn.small{padding:7px 11px;font-size:13px}.btn.danger{background:#fbe9e9;color:#a33}.btn.soft{background:#edf3f8}
+.empty{text-align:center;padding:28px;color:var(--muted);background:#fff;border:1px dashed #cbd7e3;border-radius:14px}
+.hidden{display:none!important}.back{margin-bottom:12px}.notice{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:12px 14px;color:#715a2b;font-size:13px;margin:16px 0}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.formgrid{grid-template-columns:1fr}.hero{padding:17px}.wrap{padding:14px 12px 35px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">📚</div><div><h1>مدرسة سراج التعليمية</h1><p>مدرستنا طريقنا نحو النجاح</p></div></div></header>
+<div class="wrap">
+<nav id="nav">
+<button class="active" data-page="home">الرئيسية</button>
+<button data-page="lessons">الدروس</button>
+<button data-page="exercises">التمارين</button>
+<button data-page="tests">بنك الاختبارات</button>
+<button data-page="add">إضافة محتوى</button>
+</nav>
+
+<section id="home" class="page">
+<div class="hero"><h2>مرحباً بكم في فضاء سراج 🌟</h2><p>فضاء للمرافقة المدرسية، يجمع الدروس والتمارين والاختبارات لجميع سنوات التعليم الابتدائي.</p></div>
+<div class="stats">
+<div class="stat"><strong id="lessonCount">0</strong><span>درس محفوظ</span></div>
+<div class="stat"><strong id="exerciseCount">0</strong><span>تمرين محفوظ</span></div>
+<div class="stat"><strong id="testCount">0</strong><span>اختبار محفوظ</span></div>
+</div>
+<div class="section-title"><h2>اختاري المستوى الدراسي</h2></div>
+<div class="grid" id="levels">
+<div class="tile" data-level="السنة الأولى ابتدائي"><div class="emoji">🌸</div><h3>السنة الأولى</h3><small>ابتدائي</small></div>
+<div class="tile" data-level="السنة الثانية ابتدائي"><div class="emoji">🌼</div><h3>السنة الثانية</h3><small>ابتدائي</small></div>
+<div class="tile" data-level="السنة الثالثة ابتدائي"><div class="emoji">🦋</div><h3>السنة الثالثة</h3><small>ابتدائي</small></div>
+<div class="tile" data-level="السنة الرابعة ابتدائي"><div class="emoji">⭐</div><h3>السنة الرابعة</h3><small>ابتدائي</small></div>
+<div class="tile" data-level="السنة الخامسة ابتدائي"><div class="emoji">🎓</div><h3>السنة الخامسة</h3><small>ابتدائي</small></div>
+</div>
+<div class="notice">ملاحظة مهمة: المحتوى الذي تضيفينه يُحفظ في المتصفح على هذا الهاتف. إذا فتحتِ الموقع من هاتف أو جهاز آخر فلن تنتقل الملفات تلقائياً؛ يلزم لاحقاً ربط الموقع بقاعدة بيانات سحابية لمزامنة المحتوى بين الأجهزة.</div>
+</section>
+
+<section id="library" class="page hidden">
+<button class="btn soft back" id="backHome">← العودة للمستويات</button>
+<div class="hero"><h2 id="levelTitle">المستوى الدراسي</h2><p>اختاري المادة لعرض محتواها أو أضيفي درساً جديداً.</p></div>
+<div class="grid" id="subjects">
+<div class="tile" data-subject="اللغة العربية"><div class="emoji">📖</div><h3>اللغة العربية</h3></div>
+<div class="tile" data-subject="الرياضيات"><div class="emoji">➗</div><h3>الرياضيات</h3></div>
+<div class="tile" data-subject="اللغة الفرنسية"><div class="emoji">🇫🇷</div><h3>اللغة الفرنسية</h3></div>
+<div class="tile" data-subject="اللغة الإنجليزية"><div class="emoji">🇬🇧</div><h3>اللغة الإنجليزية</h3></div>
+<div class="tile" data-subject="التربية الإسلامية"><div class="emoji">🌙</div><h3>التربية الإسلامية</h3></div>
+<div class="tile" data-subject="التربية العلمية"><div class="emoji">🔬</div><h3>التربية العلمية</h3></div>
+<div class="tile" data-subject="التاريخ والجغرافيا"><div class="emoji">🌍</div><h3>التاريخ والجغرافيا</h3></div>
+</div>
+</section>
+
+<section id="list" class="page hidden">
+<button class="btn soft back" id="backLibrary">← المواد والمستويات</button>
+<div class="section-title"><h2 id="listTitle">المحتوى</h2><button class="btn primary" id="addFromList">＋ إضافة</button></div>
+<div class="toolbar"><input id="search" placeholder="ابحثي عن عنوان أو كلمة..."><select id="kindFilter"><option value="">كل الأنواع</option><option value="lesson">الدروس</option><option value="exercise">التمارين</option><option value="test">الاختبارات</option></select></div>
+<div id="items"></div>
+</section>
+
+<section id="add" class="page hidden">
+<div class="hero"><h2>إضافة محتوى جديد ✍️</h2><p>أضيفي درساً أو تمريناً أو اختباراً، ويمكنك إرفاق ملف PDF أو صورة من الهاتف.</p></div>
+<form id="contentForm" class="panel">
+<div class="formgrid">
+<div class="field"><label for="kind">نوع المحتوى</label><select id="kind" required><option value="lesson">درس</option><option value="exercise">تمرين</option><option value="test">اختبار</option></select></div>
+<div class="field"><label for="level">المستوى</label><select id="level" required><option>السنة الأولى ابتدائي</option><option>السنة الثانية ابتدائي</option><option>السنة الثالثة ابتدائي</option><option>السنة الرابعة ابتدائي</option><option>السنة الخامسة ابتدائي</option></select></div>
+<div class="field"><label for="subject">المادة</label><select id="subject" required><option>اللغة العربية</option><option>الرياضيات</option><option>اللغة الفرنسية</option><option>اللغة الإنجليزية</option><option>التربية الإسلامية</option><option>التربية العلمية</option><option>التاريخ والجغرافيا</option></select></div>
+<div class="field"><label for="title">عنوان المحتوى</label><input id="title" required placeholder="مثلاً: درس الجمع والطرح"></div>
+</div>
+<div class="field"><label for="bodyText">اكتبي محتوى الدرس أو التعليمات (اختياري إذا أرفقت ملفاً)</label><textarea id="bodyText" placeholder="اكتبي الشرح أو الأسئلة هنا..."></textarea></div>
+<div class="field"><label for="attachment">إرفاق ملف PDF أو صورة</label><input id="attachment" type="file" accept=".pdf,image/*"><div class="hint">يمكن إرفاق ملف واحد لكل عنصر. يُفضّل أن يكون حجم الملف أقل من 10 ميغابايت.</div></div>
+<button class="btn primary" type="submit">حفظ المحتوى</button>
+<span id="saveStatus" class="hint" aria-live="polite"></span>
+</form>
+</section>
+</div>
+<footer>© مدرسة سراج التعليمية — مدرستنا طريقنا نحو النجاح</footer>
+
+<script>
+const DB_NAME='siraj_school_db', STORE='files', STORAGE_KEY='siraj_school_items_v1';
+let currentLevel='',currentSubject='',currentKind='';
+let records=loadRecords();
+function loadRecords(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]')}catch(e){return []}}
+function saveRecords(){localStorage.setItem(STORAGE_KEY,JSON.stringify(records));updateStats()}
+function updateStats(){document.getElementById('lessonCount').textContent=records.filter(x=>x.kind==='lesson').length;document.getElementById('exerciseCount').textContent=records.filter(x=>x.kind==='exercise').length;document.getElementById('testCount').textContent=records.filter(x=>x.kind==='test').length}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.page==='lessons'||b.dataset.page==='exercises'||b.dataset.page==='tests'){currentKind=b.dataset.page==='lessons'?'lesson':b.dataset.page==='exercises'?'exercise':'test';showPage('home');document.getElementById('kind').value=currentKind;document.getElementById('levels').scrollIntoView({behavior:'smooth'});alert('اختاري المستوى الدراسي ثم المادة لعرض المحتوى.')}else showPage(b.dataset.page)}));
+document.querySelectorAll('#levels .tile').forEach(t=>t.addEventListener('click',()=>{currentLevel=t.dataset.level;document.getElementById('levelTitle').textContent=currentLevel;showPage('library')}));
+document.querySelectorAll('#subjects .tile').forEach(t=>t.addEventListener('click',()=>{currentSubject=t.dataset.subject;document.getElementById('listTitle').textContent=currentLevel+' — '+currentSubject;document.getElementById('kindFilter').value=currentKind;renderItems();showPage('list')}));
+document.getElementById('backHome').onclick=()=>showPage('home');
+document.getElementById('backLibrary').onclick=()=>showPage('library');
+document.getElementById('addFromList').onclick=()=>{document.getElementById('level').value=currentLevel;document.getElementById('subject').value=currentSubject;showPage('add')};
+document.getElementById('search').addEventListener('input',renderItems);
+document.getElementById('kindFilter').addEventListener('change',renderItems);
+function dbOpen(){return new Promise((resolve,reject)=>{const r=indexedDB.open(DB_NAME,1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains(STORE))r.result.createObjectStore(STORE)};r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+async function saveFile(id,file){if(!file)return;const db=await dbOpen();return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(file,id);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
+async function getFile(id){const db=await dbOpen();return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).get(id);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
+async function deleteFile(id){if(!id)return;const db=await dbOpen();return new Promise(resolve=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).delete(id);tx.oncomplete=resolve;tx.onerror=resolve})}
+document.getElementById('contentForm').addEventListener('submit',async e=>{
+ e.preventDefault();const file=document.getElementById('attachment').files[0];if(!document.getElementById('bodyText').value.trim()&&!file){alert('اكتبي محتوى أو أرفقي ملفاً قبل الحفظ.');return}
+ const id='s'+Date.now()+'_'+Math.random().toString(16).slice(2);
+ const rec={id,kind:document.getElementById('kind').value,level:document.getElementById('level').value,subject:document.getElementById('subject').value,title:document.getElementById('title').value.trim(),body:document.getElementById('bodyText').value.trim(),fileId:file?id:null,fileName:file?file.name:'',fileType:file?file.type:''};
+ try{if(file)await saveFile(id,file);records.unshift(rec);saveRecords();e.target.reset();document.getElementById('saveStatus').textContent='تم الحفظ بنجاح ✓';setTimeout(()=>document.getElementById('saveStatus').textContent='',3500);if(currentLevel&&currentSubject){currentKind='';renderItems();showPage('list')}else showPage('home')}catch(err){alert('تعذّر الحفظ. تحققي من مساحة التخزين وحجم الملف.')}
+});
+function kindName(k){return k==='lesson'?'درس':k==='exercise'?'تمرين':'اختبار'}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function renderItems(){
+ const box=document.getElementById('items'),q=document.getElementById('search').value.trim().toLowerCase(),k=document.getElementById('kindFilter').value;
+ const list=records.filter(r=>r.level===currentLevel&&r.subject===currentSubject&&(!k||r.kind===k)&&(!q||(r.title+' '+r.body).toLowerCase().includes(q)));
+ if(!list.length){box.innerHTML='<div class="empty">لا يوجد محتوى هنا بعد.<br>اضغطي على «إضافة» لإدراج أول درس أو تمرين.</div>';return}
+ box.innerHTML='';
+ for(const r of list){
+  const div=document.createElement('article');div.className='item';
+  div.innerHTML='<h3>'+esc(r.title)+'</h3><div class="meta">'+kindName(r.kind)+' • '+esc(r.level)+' • '+esc(r.subject)+'</div>'+(r.body?'<p>'+esc(r.body)+'</p>':'')+(r.fileName?'<div class="meta">📎 '+esc(r.fileName)+'</div>':'')+'<div class="actions"><button class="btn small soft" data-open="'+r.id+'">فتح المرفق</button><button class="btn small danger" data-delete="'+r.id+'">حذف</button></div>';
+  if(!r.fileId)div.querySelector('[data-open]').disabled=true;
+  div.querySelector('[data-open]').onclick=async()=>{const f=await getFile(r.id);if(!f){alert('لم نعثر على الملف المرفق في هذا المتصفح.');return}const url=URL.createObjectURL(f);window.open(url,'_blank');setTimeout(()=>URL.revokeObjectURL(url),60000)};
+  div.querySelector('[data-delete]').onclick=async()=>{if(confirm('هل تريدين حذف هذا المحتوى؟')){records=records.filter(x=>x.id!==r.id);await deleteFile(r.id);saveRecords();renderItems()}};
+  box.appendChild(div);
+ }
+}
+updateStats();
+</script>
+</body>
+</html>
