@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -7,54 +8,117 @@
 <title>مدرسة سراج التعليمية</title>
 <style>
 :root{--navy:#173b63;--blue:#245786;--gold:#e4b85e;--bg:#f3f6fa;--ink:#203247;--muted:#718096;--white:#fff;--line:#e4eaf1;--green:#26856b;--red:#c65353}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
-header{background:linear-gradient(125deg,#173b63,#28618a);color:#fff;padding:22px max(18px,calc((100% - 1120px)/2));position:relative;overflow:hidden}
-header:after{content:"✦";position:absolute;left:8%;top:-25px;font-size:130px;color:#ffffff12}
-.brand{display:flex;align-items:center;gap:14px}.logo{width:58px;height:58px;border-radius:18px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-size:30px}
-h1{font-size:clamp(22px,4vw,32px);margin:0}header p{margin:4px 0 0;color:#e8f0f8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+header{background:linear-gradient(125deg,#173b63,#28618a);color:white;padding:22px max(18px,calc((100% - 1120px)/2));position:relative;overflow:hidden}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:58px;height:58px;border-radius:18px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-size:30px}
+h1{font-size:clamp(22px,4vw,32px);margin:0}
+header p{margin:4px 0 0;color:#e8f0f8}
 .wrap{max-width:1120px;margin:auto;padding:20px 16px 48px}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 nav button,.btn{border:0;border-radius:12px;padding:10px 15px;background:#e5edf5;color:var(--navy);font-weight:bold;cursor:pointer;font-family:inherit}
-nav button.active,.btn.primary{background:var(--navy);color:#fff}button:hover{filter:brightness(.97)}
+nav button.active,.btn.primary{background:var(--navy);color:white}
+button:hover{filter:brightness(.97)}
 .hero{background:linear-gradient(110deg,#fff,#f9f4e9);border:1px solid #eee3ca;border-radius:20px;padding:22px;margin-bottom:18px}
-.hero h2{margin:0 0 5px;color:var(--navy)}.hero p{margin:0;color:#65758a}
+.hero h2{margin:0 0 5px;color:var(--navy)}
+.hero p{margin:0;color:#65758a}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
-.stat,.panel,.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
-.stat strong{display:block;font-size:25px;color:var(--navy)}.stat span{color:var(--muted);font-size:13px}
-.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 12px}.section-title h2{margin:0;color:var(--navy);font-size:20px}
+.stat,.panel,.tile{background:white;border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat strong{display:block;font-size:25px;color:var(--navy)}
+.stat span{color:var(--muted);font-size:13px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 12px}
+.section-title h2{margin:0;color:var(--navy);font-size:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}
-.tile{cursor:pointer;text-align:center;transition:.15s}.tile:hover{border-color:#9bb5ce;transform:translateY(-2px)}.tile .emoji{font-size:32px}.tile h3{margin:5px 0;color:var(--navy);font-size:17px}.tile small{color:var(--muted)}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.toolbar input,.toolbar select,input,select,textarea{font:inherit}
-input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d6e0ea;border-radius:11px;background:#fff;color:var(--ink)}
-.toolbar input{flex:1;min-width:180px}.toolbar select{width:auto;min-width:150px}
-.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin-bottom:12px}.field label{display:block;font-weight:bold;margin-bottom:5px;color:#40566d;font-size:14px}
-textarea{min-height:125px;resize:vertical}.hint{font-size:12px;color:var(--muted);margin-top:5px}
-.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;margin:10px 0}.item h3{margin:0 0 4px;color:var(--navy)}.meta{font-size:12px;color:var(--muted);margin-bottom:8px}.item p{white-space:pre-wrap;margin:8px 0}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.btn.small{padding:7px 11px;font-size:13px}.btn.danger{background:#fbe9e9;color:#a33}.btn.soft{background:#edf3f8}
-.empty{text-align:center;padding:28px;color:var(--muted);background:#fff;border:1px dashed #cbd7e3;border-radius:14px}
-.hidden{display:none!important}.back{margin-bottom:12px}.notice{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:12px 14px;color:#715a2b;font-size:13px;margin:16px 0}
+.tile{cursor:pointer;text-align:center;transition:.15s}
+.tile:hover{border-color:#9bb5ce;transform:translateY(-2px)}
+.tile .emoji{font-size:32px}
+.tile h3{margin:5px 0;color:var(--navy);font-size:17px}
+.tile small{color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.toolbar input{flex:1;min-width:180px}
+.toolbar select{width:auto;min-width:150px}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1px solid #d6e0ea;border-radius:11px;background:white;color:var(--ink)}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{margin-bottom:12px}
+.field label{display:block;font-weight:bold;margin-bottom:5px;color:#40566d;font-size:14px}
+textarea{min-height:125px;resize:vertical}
+.hint{font-size:12px;color:var(--muted);margin-top:5px}
+.item{background:white;border:1px solid var(--line);border-radius:14px;padding:15px;margin:10px 0}
+.item h3{margin:0 0 4px;color:var(--navy)}
+.meta{font-size:12px;color:var(--muted);margin-bottom:8px}
+.item p{white-space:pre-wrap;margin:8px 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn.small{padding:7px 11px;font-size:13px}
+.btn.danger{background:#fbe9e9;color:#a33}
+.btn.soft{background:#edf3f8}
+.empty{text-align:center;padding:28px;color:var(--muted);background:white;border:1px dashed #cbd7e3;border-radius:14px}
+.hidden{display:none!important}
+.back{margin-bottom:12px}
+.notice{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:12px 14px;color:#715a2b;font-size:13px;margin:16px 0}
+.lab-hero{background:linear-gradient(125deg,#173b63,#247d83);color:white;border-radius:20px;padding:24px;margin-bottom:18px;text-align:center}
+.lab-hero h2{font-size:25px;margin:0}
+.lab-hero p{color:#e2f2f1}
+.lab-hero .signature{color:#ffe2a0;font-weight:bold;font-size:17px}
+.lab-card{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;margin:12px 0}
+.lab-card h3{color:var(--navy);margin-top:0}
+.lab-icon{font-size:40px}
+.result{background:#edf5fa;padding:14px;border-radius:12px;margin:12px 0}
+.result strong{color:var(--navy)}
+.sim-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input[type=range]{padding:0;accent-color:var(--blue)}
+.sim-screen{background:#f8fbff;border:1px solid #dbe5ef;padding:14px;border-radius:14px;margin-top:15px}
+.sim-screen canvas{width:100%;height:190px;display:block}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
-@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.formgrid{grid-template-columns:1fr}.hero{padding:17px}.wrap{padding:14px 12px 35px}}
+@media(max-width:600px){
+.stats{grid-template-columns:1fr 1fr}
+.formgrid,.sim-controls{grid-template-columns:1fr}
+.hero{padding:17px}
+.wrap{padding:14px 12px 35px}
+}
+@media print{
+nav,.no-print,.actions,footer{display:none!important}
+body{background:white}
+.page.hidden{display:none!important}
+}
 </style>
 </head>
 <body>
-<header><div class="brand"><div class="logo">📚</div><div><h1>مدرسة سراج التعليمية</h1><p>مدرستنا طريقنا نحو النجاح</p></div></div></header>
+
+<header>
+<div class="brand">
+<div class="logo">📚</div>
+<div>
+<h1>مدرسة سراج التعليمية</h1>
+<p>مدرستنا طريقنا نحو النجاح</p>
+</div>
+</div>
+</header>
+
 <div class="wrap">
+
 <nav id="nav">
 <button class="active" data-page="home">الرئيسية</button>
 <button data-page="lessons">الدروس</button>
 <button data-page="exercises">التمارين</button>
 <button data-page="tests">بنك الاختبارات</button>
+<button data-page="lab">🔬 مخبر سراج</button>
 <button data-page="add">إضافة محتوى</button>
 </nav>
 
+<!-- الرئيسية -->
 <section id="home" class="page">
-<div class="hero"><h2>مرحباً بكم في فضاء سراج 🌟</h2><p>فضاء للمرافقة المدرسية، يجمع الدروس والتمارين والاختبارات لجميع سنوات التعليم الابتدائي.</p></div>
+<div class="hero">
+<h2>مرحباً بكم في فضاء سراج 🌟</h2>
+<p>فضاء للمرافقة المدرسية، يجمع الدروس والتمارين والاختبارات لجميع سنوات التعليم الابتدائي.</p>
+</div>
+
 <div class="stats">
 <div class="stat"><strong id="lessonCount">0</strong><span>درس محفوظ</span></div>
 <div class="stat"><strong id="exerciseCount">0</strong><span>تمرين محفوظ</span></div>
 <div class="stat"><strong id="testCount">0</strong><span>اختبار محفوظ</span></div>
 </div>
+
 <div class="section-title"><h2>اختاري المستوى الدراسي</h2></div>
 <div class="grid" id="levels">
 <div class="tile" data-level="السنة الأولى ابتدائي"><div class="emoji">🌸</div><h3>السنة الأولى</h3><small>ابتدائي</small></div>
@@ -63,12 +127,19 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
 <div class="tile" data-level="السنة الرابعة ابتدائي"><div class="emoji">⭐</div><h3>السنة الرابعة</h3><small>ابتدائي</small></div>
 <div class="tile" data-level="السنة الخامسة ابتدائي"><div class="emoji">🎓</div><h3>السنة الخامسة</h3><small>ابتدائي</small></div>
 </div>
-<div class="notice">ملاحظة مهمة: المحتوى الذي تضيفينه يُحفظ في المتصفح على هذا الهاتف. إذا فتحتِ الموقع من هاتف أو جهاز آخر فلن تنتقل الملفات تلقائياً؛ يلزم لاحقاً ربط الموقع بقاعدة بيانات سحابية لمزامنة المحتوى بين الأجهزة.</div>
+
+<div class="notice">
+المحتوى محفوظ محلياً على هذا الجهاز والمتصفح. لا تتم مزامنته تلقائياً بين الأجهزة.
+</div>
 </section>
 
+<!-- المواد -->
 <section id="library" class="page hidden">
 <button class="btn soft back" id="backHome">← العودة للمستويات</button>
-<div class="hero"><h2 id="levelTitle">المستوى الدراسي</h2><p>اختاري المادة لعرض محتواها أو أضيفي درساً جديداً.</p></div>
+<div class="hero">
+<h2 id="levelTitle">المستوى الدراسي</h2>
+<p>اختاري المادة لعرض محتواها.</p>
+</div>
 <div class="grid" id="subjects">
 <div class="tile" data-subject="اللغة العربية"><div class="emoji">📖</div><h3>اللغة العربية</h3></div>
 <div class="tile" data-subject="الرياضيات"><div class="emoji">➗</div><h3>الرياضيات</h3></div>
@@ -80,74 +151,561 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
 </div>
 </section>
 
+<!-- قائمة المحتوى -->
 <section id="list" class="page hidden">
 <button class="btn soft back" id="backLibrary">← المواد والمستويات</button>
-<div class="section-title"><h2 id="listTitle">المحتوى</h2><button class="btn primary" id="addFromList">＋ إضافة</button></div>
-<div class="toolbar"><input id="search" placeholder="ابحثي عن عنوان أو كلمة..."><select id="kindFilter"><option value="">كل الأنواع</option><option value="lesson">الدروس</option><option value="exercise">التمارين</option><option value="test">الاختبارات</option></select></div>
+<div class="section-title">
+<h2 id="listTitle">المحتوى</h2>
+<button class="btn primary" id="addFromList">＋ إضافة</button>
+</div>
+<div class="toolbar">
+<input id="search" placeholder="ابحثي عن عنوان أو كلمة...">
+<select id="kindFilter">
+<option value="">كل الأنواع</option>
+<option value="lesson">الدروس</option>
+<option value="exercise">التمارين</option>
+<option value="test">الاختبارات</option>
+</select>
+</div>
 <div id="items"></div>
 </section>
 
+<!-- إضافة محتوى مدرسي -->
 <section id="add" class="page hidden">
-<div class="hero"><h2>إضافة محتوى جديد ✍️</h2><p>أضيفي درساً أو تمريناً أو اختباراً، ويمكنك إرفاق ملف PDF أو صورة من الهاتف.</p></div>
+<div class="hero">
+<h2>إضافة محتوى جديد ✍️</h2>
+<p>أضيفي درساً أو تمريناً أو اختباراً.</p>
+</div>
 <form id="contentForm" class="panel">
 <div class="formgrid">
-<div class="field"><label for="kind">نوع المحتوى</label><select id="kind" required><option value="lesson">درس</option><option value="exercise">تمرين</option><option value="test">اختبار</option></select></div>
-<div class="field"><label for="level">المستوى</label><select id="level" required><option>السنة الأولى ابتدائي</option><option>السنة الثانية ابتدائي</option><option>السنة الثالثة ابتدائي</option><option>السنة الرابعة ابتدائي</option><option>السنة الخامسة ابتدائي</option></select></div>
-<div class="field"><label for="subject">المادة</label><select id="subject" required><option>اللغة العربية</option><option>الرياضيات</option><option>اللغة الفرنسية</option><option>اللغة الإنجليزية</option><option>التربية الإسلامية</option><option>التربية العلمية</option><option>التاريخ والجغرافيا</option></select></div>
-<div class="field"><label for="title">عنوان المحتوى</label><input id="title" required placeholder="مثلاً: درس الجمع والطرح"></div>
+<div class="field"><label>نوع المحتوى</label>
+<select id="kind" required>
+<option value="lesson">درس</option>
+<option value="exercise">تمرين</option>
+<option value="test">اختبار</option>
+</select></div>
+<div class="field"><label>المستوى</label>
+<select id="level" required>
+<option>السنة الأولى ابتدائي</option>
+<option>السنة الثانية ابتدائي</option>
+<option>السنة الثالثة ابتدائي</option>
+<option>السنة الرابعة ابتدائي</option>
+<option>السنة الخامسة ابتدائي</option>
+</select></div>
+<div class="field"><label>المادة</label>
+<select id="subject" required>
+<option>اللغة العربية</option>
+<option>الرياضيات</option>
+<option>اللغة الفرنسية</option>
+<option>اللغة الإنجليزية</option>
+<option>التربية الإسلامية</option>
+<option>التربية العلمية</option>
+<option>التاريخ والجغرافيا</option>
+</select></div>
+<div class="field"><label>عنوان المحتوى</label>
+<input id="title" required placeholder="عنوان الدرس">
 </div>
-<div class="field"><label for="bodyText">اكتبي محتوى الدرس أو التعليمات (اختياري إذا أرفقت ملفاً)</label><textarea id="bodyText" placeholder="اكتبي الشرح أو الأسئلة هنا..."></textarea></div>
-<div class="field"><label for="attachment">إرفاق ملف PDF أو صورة</label><input id="attachment" type="file" accept=".pdf,image/*"><div class="hint">يمكن إرفاق ملف واحد لكل عنصر. يُفضّل أن يكون حجم الملف أقل من 10 ميغابايت.</div></div>
+</div>
+<div class="field">
+<label>محتوى الدرس أو التعليمات</label>
+<textarea id="bodyText"></textarea>
+</div>
+<div class="field">
+<label>إرفاق PDF أو صورة</label>
+<input id="attachment" type="file" accept=".pdf,image/*">
+</div>
 <button class="btn primary" type="submit">حفظ المحتوى</button>
-<span id="saveStatus" class="hint" aria-live="polite"></span>
+<span id="saveStatus" class="hint"></span>
 </form>
 </section>
+
+<!-- مخبر سراج العلمي -->
+<section id="lab" class="page hidden">
+
+<div class="lab-hero">
+<div style="font-size:48px">🔬⚗️🧲</div>
+<h2>مخبر سراج للتجارب العلمية</h2>
+<p>نتعلم بالبحث والتجربة والاكتشاف</p>
+<div class="signature">إشراف وإعداد: Amel Keddachi</div>
 </div>
-<footer>© مدرسة سراج التعليمية — مدرستنا طريقنا نحو النجاح</footer>
+
+<div class="notice">
+مرحباً بك في مخبر سراج. هنا يمكنك اكتشاف التجارب العلمية، مشاهدة المحاكاة، وإضافة تجاربك الخاصة.
+</div>
+
+<div class="section-title"><h2>أقسام المخبر</h2></div>
+
+<div class="grid" id="labCategories">
+<div class="tile" data-cat="الكهرباء والمكثفات"><div class="emoji">⚡</div><h3>الكهرباء والمكثفات</h3><small>الدارات والشحن والتفريغ</small></div>
+<div class="tile" data-cat="المغناطيسية"><div class="emoji">🧲</div><h3>المغناطيسية</h3><small>المغناطيس والحقل المغناطيسي</small></div>
+<div class="tile" data-cat="الميكانيك والحركة"><div class="emoji">🚗</div><h3>الميكانيك والحركة</h3><small>الحركة والسقوط والقوى</small></div>
+<div class="tile" data-cat="الكيمياء"><div class="emoji">⚗️</div><h3>الكيمياء</h3><small>الذرات والجزيئات والتحولات</small></div>
+<div class="tile" data-cat="القياسات والمنحنيات"><div class="emoji">📊</div><h3>القياسات والمنحنيات</h3><small>الجداول والرسوم البيانية</small></div>
+</div>
+
+<div class="section-title">
+<h2>🧪 محاكاة شحن وتفريغ المكثفة</h2>
+</div>
+
+<div class="lab-card">
+<h3>تجربة دارة RC</h3>
+<p>ندرس تطور التوتر الكهربائي بين طرفي المكثفة أثناء الشحن والتفريغ.</p>
+
+<div class="sim-controls">
+<div class="field">
+<label>المقاومة R (كيلو أوم)</label>
+<input type="number" id="resistance" value="10" min="0.1" step="0.1">
+</div>
+<div class="field">
+<label>السعة C (ميكروفاراد)</label>
+<input type="number" id="capacitance" value="100" min="0.1" step="1">
+</div>
+<div class="field">
+<label>توتر المولد E (فولت)</label>
+<input type="number" id="voltage" value="9" min="0.1" step="0.1">
+</div>
+<div class="field">
+<label>نوع التجربة</label>
+<select id="simMode">
+<option value="charge">شحن المكثفة</option>
+<option value="discharge">تفريغ المكثفة</option>
+</select>
+</div>
+</div>
+
+<div class="field">
+<label>الزمن: <strong id="timeLabel">0</strong> × ثابت الزمن</label>
+<input type="range" id="timeRange" min="0" max="5" step="0.1" value="0">
+</div>
+
+<div class="result">
+<div>ثابت الزمن τ = R × C</div>
+<strong id="tauResult">1 ثانية</strong>
+<hr>
+<div>التوتر بين طرفي المكثفة Uc</div>
+<strong id="ucResult">0 V</strong>
+<hr>
+<div>الشحنة Q = C × Uc</div>
+<strong id="qResult">0 µC</strong>
+</div>
+
+<div class="sim-screen">
+<canvas id="graph" width="700" height="280"></canvas>
+<p id="simExplanation">ابدئي بتحريك مؤشر الزمن لمشاهدة تطور التوتر.</p>
+</div>
+<button class="btn primary" id="resetSim">إعادة التجربة</button>
+<button class="btn soft" onclick="window.print()">طباعة التجربة</button>
+</div>
+
+<div class="section-title">
+<h2>إضافة تجربة جديدة</h2>
+</div>
+
+<form id="experimentForm" class="panel">
+<div class="field">
+<label>عنوان التجربة</label>
+<input id="expTitle" required placeholder="مثلاً: تجربة المغناطيس">
+</div>
+<div class="field">
+<label>القسم العلمي</label>
+<select id="expCategory">
+<option>الكهرباء والمكثفات</option>
+<option>المغناطيسية</option>
+<option>الميكانيك والحركة</option>
+<option>الكيمياء</option>
+<option>القياسات والمنحنيات</option>
+</select>
+</div>
+<div class="field">
+<label>الأدوات المستعملة</label>
+<textarea id="expTools" placeholder="اكتبي الأدوات اللازمة..."></textarea>
+</div>
+<div class="field">
+<label>خطوات إنجاز التجربة</label>
+<textarea id="expSteps" required placeholder="اكتبي مراحل التجربة بالتفصيل..."></textarea>
+</div>
+<div class="field">
+<label>النتائج والملاحظات</label>
+<textarea id="expResults" placeholder="ما النتائج التي توصلنا إليها؟"></textarea>
+</div>
+<div class="field">
+<label>إرفاق صورة أو ملف PDF</label>
+<input type="file" id="expFile" accept=".pdf,image/*">
+</div>
+<button class="btn primary" type="submit">حفظ التجربة</button>
+</form>
+
+<div class="section-title"><h2>تجاربي المحفوظة</h2></div>
+<div id="experimentsList"></div>
+
+</section>
+
+</div>
+
+<footer>
+© مدرسة سراج التعليمية — مخبر سراج العلمي — Amel Keddachi
+</footer>
 
 <script>
-const DB_NAME='siraj_school_db', STORE='files', STORAGE_KEY='siraj_school_items_v1';
+const STORAGE_KEY='siraj_school_items_v1';
+const EXP_KEY='siraj_school_experiments_v1';
+const DB_NAME='siraj_school_db';
+const STORE='files';
+
+let records=load(STORAGE_KEY);
+let experiments=load(EXP_KEY);
 let currentLevel='',currentSubject='',currentKind='';
-let records=loadRecords();
-function loadRecords(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]')}catch(e){return []}}
-function saveRecords(){localStorage.setItem(STORAGE_KEY,JSON.stringify(records));updateStats()}
-function updateStats(){document.getElementById('lessonCount').textContent=records.filter(x=>x.kind==='lesson').length;document.getElementById('exerciseCount').textContent=records.filter(x=>x.kind==='exercise').length;document.getElementById('testCount').textContent=records.filter(x=>x.kind==='test').length}
-function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo(0,0)}
-document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.page==='lessons'||b.dataset.page==='exercises'||b.dataset.page==='tests'){currentKind=b.dataset.page==='lessons'?'lesson':b.dataset.page==='exercises'?'exercise':'test';showPage('home');document.getElementById('kind').value=currentKind;document.getElementById('levels').scrollIntoView({behavior:'smooth'});alert('اختاري المستوى الدراسي ثم المادة لعرض المحتوى.')}else showPage(b.dataset.page)}));
-document.querySelectorAll('#levels .tile').forEach(t=>t.addEventListener('click',()=>{currentLevel=t.dataset.level;document.getElementById('levelTitle').textContent=currentLevel;showPage('library')}));
-document.querySelectorAll('#subjects .tile').forEach(t=>t.addEventListener('click',()=>{currentSubject=t.dataset.subject;document.getElementById('listTitle').textContent=currentLevel+' — '+currentSubject;document.getElementById('kindFilter').value=currentKind;renderItems();showPage('list')}));
+
+function load(key){
+ try{return JSON.parse(localStorage.getItem(key)||'[]')}
+ catch(e){return []}
+}
+function save(key,data){
+ localStorage.setItem(key,JSON.stringify(data));
+}
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));
+ document.getElementById(id).classList.remove('hidden');
+ document.querySelectorAll('nav button').forEach(b=>{
+ b.classList.toggle('active',b.dataset.page===id);
+ });
+ window.scrollTo(0,0);
+}
+function updateStats(){
+ document.getElementById('lessonCount').textContent=records.filter(x=>x.kind==='lesson').length;
+ document.getElementById('exerciseCount').textContent=records.filter(x=>x.kind==='exercise').length;
+ document.getElementById('testCount').textContent=records.filter(x=>x.kind==='test').length;
+}
+function esc(s){
+ return String(s||'').replace(/[&<>"']/g,c=>({
+ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+ }[c]));
+}
+
+document.querySelectorAll('nav button').forEach(b=>{
+ b.addEventListener('click',()=>{
+ const id=b.dataset.page;
+ if(['lessons','exercises','tests'].includes(id)){
+ currentKind=id==='lessons'?'lesson':id==='exercises'?'exercise':'test';
+ document.getElementById('kind').value=currentKind;
+ showPage('home');
+ document.getElementById('levels').scrollIntoView({behavior:'smooth'});
+ alert('اختاري المستوى ثم المادة لعرض المحتوى.');
+ }else showPage(id);
+ });
+});
+
+document.querySelectorAll('#levels .tile').forEach(t=>{
+ t.onclick=()=>{
+ currentLevel=t.dataset.level;
+ document.getElementById('levelTitle').textContent=currentLevel;
+ showPage('library');
+ };
+});
+document.querySelectorAll('#subjects .tile').forEach(t=>{
+ t.onclick=()=>{
+ currentSubject=t.dataset.subject;
+ document.getElementById('listTitle').textContent=currentLevel+' — '+currentSubject;
+ document.getElementById('kindFilter').value=currentKind;
+ renderItems();
+ showPage('list');
+ };
+});
+
 document.getElementById('backHome').onclick=()=>showPage('home');
 document.getElementById('backLibrary').onclick=()=>showPage('library');
-document.getElementById('addFromList').onclick=()=>{document.getElementById('level').value=currentLevel;document.getElementById('subject').value=currentSubject;showPage('add')};
-document.getElementById('search').addEventListener('input',renderItems);
-document.getElementById('kindFilter').addEventListener('change',renderItems);
-function dbOpen(){return new Promise((resolve,reject)=>{const r=indexedDB.open(DB_NAME,1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains(STORE))r.result.createObjectStore(STORE)};r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
-async function saveFile(id,file){if(!file)return;const db=await dbOpen();return new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(file,id);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
-async function getFile(id){const db=await dbOpen();return new Promise((resolve,reject)=>{const r=db.transaction(STORE).objectStore(STORE).get(id);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
-async function deleteFile(id){if(!id)return;const db=await dbOpen();return new Promise(resolve=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).delete(id);tx.oncomplete=resolve;tx.onerror=resolve})}
-document.getElementById('contentForm').addEventListener('submit',async e=>{
- e.preventDefault();const file=document.getElementById('attachment').files[0];if(!document.getElementById('bodyText').value.trim()&&!file){alert('اكتبي محتوى أو أرفقي ملفاً قبل الحفظ.');return}
- const id='s'+Date.now()+'_'+Math.random().toString(16).slice(2);
- const rec={id,kind:document.getElementById('kind').value,level:document.getElementById('level').value,subject:document.getElementById('subject').value,title:document.getElementById('title').value.trim(),body:document.getElementById('bodyText').value.trim(),fileId:file?id:null,fileName:file?file.name:'',fileType:file?file.type:''};
- try{if(file)await saveFile(id,file);records.unshift(rec);saveRecords();e.target.reset();document.getElementById('saveStatus').textContent='تم الحفظ بنجاح ✓';setTimeout(()=>document.getElementById('saveStatus').textContent='',3500);if(currentLevel&&currentSubject){currentKind='';renderItems();showPage('list')}else showPage('home')}catch(err){alert('تعذّر الحفظ. تحققي من مساحة التخزين وحجم الملف.')}
-});
-function kindName(k){return k==='lesson'?'درس':k==='exercise'?'تمرين':'اختبار'}
-function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+document.getElementById('addFromList').onclick=()=>{
+ document.getElementById('level').value=currentLevel;
+ document.getElementById('subject').value=currentSubject;
+ showPage('add');
+};
+document.getElementById('search').oninput=renderItems;
+document.getElementById('kindFilter').onchange=renderItems;
+
+function dbOpen(){
+ return new Promise((resolve,reject)=>{
+ const r=indexedDB.open(DB_NAME,1);
+ r.onupgradeneeded=()=>{
+ if(!r.result.objectStoreNames.contains(STORE))
+ r.result.createObjectStore(STORE);
+ };
+ r.onsuccess=()=>resolve(r.result);
+ r.onerror=()=>reject(r.error);
+ });
+}
+async function saveFile(id,file){
+ if(!file)return;
+ const db=await dbOpen();
+ return new Promise((resolve,reject)=>{
+ const tx=db.transaction(STORE,'readwrite');
+ tx.objectStore(STORE).put(file,id);
+ tx.oncomplete=resolve;
+ tx.onerror=()=>reject(tx.error);
+ });
+}
+async function getFile(id){
+ const db=await dbOpen();
+ return new Promise((resolve,reject)=>{
+ const r=db.transaction(STORE).objectStore(STORE).get(id);
+ r.onsuccess=()=>resolve(r.result);
+ r.onerror=()=>reject(r.error);
+ });
+}
+async function deleteFile(id){
+ if(!id)return;
+ const db=await dbOpen();
+ return new Promise(resolve=>{
+ const tx=db.transaction(STORE,'readwrite');
+ tx.objectStore(STORE).delete(id);
+ tx.oncomplete=resolve;
+ tx.onerror=resolve;
+ });
+}
+
+document.getElementById('contentForm').onsubmit=async e=>{
+ e.preventDefault();
+ const file=document.getElementById('attachment').files[0];
+ const body=document.getElementById('bodyText').value.trim();
+ if(!body&&!file){alert('اكتبي محتوى أو أرفقي ملفاً.');return}
+ const id='s'+Date.now();
+ const rec={
+ id,kind:document.getElementById('kind').value,
+ level:document.getElementById('level').value,
+ subject:document.getElementById('subject').value,
+ title:document.getElementById('title').value.trim(),
+ body,fileId:file?id:null,
+ fileName:file?file.name:'',
+ fileType:file?file.type:''
+ };
+ try{
+ if(file)await saveFile(id,file);
+ records.unshift(rec);
+ save(STORAGE_KEY,records);
+ updateStats();
+ e.target.reset();
+ document.getElementById('saveStatus').textContent='تم الحفظ بنجاح ✓';
+ if(currentLevel&&currentSubject){renderItems();showPage('list')}
+ else showPage('home');
+ }catch(err){alert('تعذر الحفظ. تحققي من مساحة التخزين.')}
+};
+
+function kindName(k){
+ return k==='lesson'?'درس':k==='exercise'?'تمرين':'اختبار';
+}
 async function renderItems(){
- const box=document.getElementById('items'),q=document.getElementById('search').value.trim().toLowerCase(),k=document.getElementById('kindFilter').value;
- const list=records.filter(r=>r.level===currentLevel&&r.subject===currentSubject&&(!k||r.kind===k)&&(!q||(r.title+' '+r.body).toLowerCase().includes(q)));
- if(!list.length){box.innerHTML='<div class="empty">لا يوجد محتوى هنا بعد.<br>اضغطي على «إضافة» لإدراج أول درس أو تمرين.</div>';return}
+ const box=document.getElementById('items');
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ const k=document.getElementById('kindFilter').value;
+ const list=records.filter(r=>
+ r.level===currentLevel&&r.subject===currentSubject&&
+ (!k||r.kind===k)&&
+ (!q||(r.title+' '+r.body).toLowerCase().includes(q))
+ );
+ if(!list.length){
+ box.innerHTML='<div class="empty">لا يوجد محتوى هنا بعد.<br>اضغطي على إضافة لإدراج أول درس.</div>';
+ return;
+ }
  box.innerHTML='';
  for(const r of list){
-  const div=document.createElement('article');div.className='item';
-  div.innerHTML='<h3>'+esc(r.title)+'</h3><div class="meta">'+kindName(r.kind)+' • '+esc(r.level)+' • '+esc(r.subject)+'</div>'+(r.body?'<p>'+esc(r.body)+'</p>':'')+(r.fileName?'<div class="meta">📎 '+esc(r.fileName)+'</div>':'')+'<div class="actions"><button class="btn small soft" data-open="'+r.id+'">فتح المرفق</button><button class="btn small danger" data-delete="'+r.id+'">حذف</button></div>';
-  if(!r.fileId)div.querySelector('[data-open]').disabled=true;
-  div.querySelector('[data-open]').onclick=async()=>{const f=await getFile(r.id);if(!f){alert('لم نعثر على الملف المرفق في هذا المتصفح.');return}const url=URL.createObjectURL(f);window.open(url,'_blank');setTimeout(()=>URL.revokeObjectURL(url),60000)};
-  div.querySelector('[data-delete]').onclick=async()=>{if(confirm('هل تريدين حذف هذا المحتوى؟')){records=records.filter(x=>x.id!==r.id);await deleteFile(r.id);saveRecords();renderItems()}};
-  box.appendChild(div);
+ const div=document.createElement('article');
+ div.className='item';
+ div.innerHTML=
+ '<h3>'+esc(r.title)+'</h3>'+
+ '<div class="meta">'+kindName(r.kind)+' • '+esc(r.level)+' • '+esc(r.subject)+'</div>'+
+ (r.body?'<p>'+esc(r.body)+'</p>':'')+
+ (r.fileName?'<div class="meta">📎 '+esc(r.fileName)+'</div>':'')+
+ '<div class="actions"><button class="btn small soft" data-open>فتح المرفق</button><button class="btn small danger" data-delete>حذف</button></div>';
+ const open=div.querySelector('[data-open]');
+ if(!r.fileId)open.disabled=true;
+ open.onclick=async()=>{
+ const f=await getFile(r.id);
+ if(!f){alert('لم نعثر على الملف.');return}
+ const url=URL.createObjectURL(f);
+ window.open(url,'_blank');
+ };
+ div.querySelector('[data-delete]').onclick=async()=>{
+ if(confirm('هل تريدين حذف هذا المحتوى؟')){
+ records=records.filter(x=>x.id!==r.id);
+ await deleteFile(r.id);
+ save(STORAGE_KEY,records);
+ updateStats();
+ renderItems();
+ }
+ };
+ box.appendChild(div);
  }
 }
+
+/* أقسام المخبر */
+document.querySelectorAll('#labCategories .tile').forEach(t=>{
+ t.onclick=()=>{
+ const category=t.dataset.cat;
+ document.getElementById('expCategory').value=category;
+ document.getElementById('expTitle').focus();
+ document.getElementById('experimentForm').scrollIntoView({behavior:'smooth'});
+ };
+});
+
+/* حفظ التجارب */
+document.getElementById('experimentForm').onsubmit=async e=>{
+ e.preventDefault();
+ const file=document.getElementById('expFile').files[0];
+ const id='exp'+Date.now();
+ const rec={
+ id,
+ title:document.getElementById('expTitle').value.trim(),
+ category:document.getElementById('expCategory').value,
+ tools:document.getElementById('expTools').value.trim(),
+ steps:document.getElementById('expSteps').value.trim(),
+ results:document.getElementById('expResults').value.trim(),
+ fileId:file?id:null,
+ fileName:file?file.name:'',
+ fileType:file?file.type:''
+ };
+ try{
+ if(file)await saveFile(id,file);
+ experiments.unshift(rec);
+ save(EXP_KEY,experiments);
+ e.target.reset();
+ renderExperiments();
+ alert('تم حفظ التجربة بنجاح ✓');
+ }catch(err){alert('تعذر حفظ التجربة.');}
+};
+
+async function renderExperiments(){
+ const box=document.getElementById('experimentsList');
+ if(!experiments.length){
+ box.innerHTML='<div class="empty">لم تضيفي تجارب بعد. ابدئي بإضافة تجربتك الأولى.</div>';
+ return;
+ }
+ box.innerHTML='';
+ for(const r of experiments){
+ const div=document.createElement('article');
+ div.className='item';
+ div.innerHTML=
+ '<h3>🧪 '+esc(r.title)+'</h3>'+
+ '<div class="meta">'+esc(r.category)+'</div>'+
+ (r.tools?'<p><strong>الأدوات:</strong><br>'+esc(r.tools)+'</p>':'')+
+ '<p><strong>خطوات التجربة:</strong><br>'+esc(r.steps)+'</p>'+
+ (r.results?'<p><strong>النتائج:</strong><br>'+esc(r.results)+'</p>':'')+
+ (r.fileName?'<div class="meta">📎 '+esc(r.fileName)+'</div>':'')+
+ '<div class="actions">'+
+ '<button class="btn small soft" data-open>فتح المرفق</button>'+
+ '<button class="btn small soft" data-print>طباعة</button>'+
+ '<button class="btn small danger" data-delete>حذف</button>'+
+ '</div>';
+ const open=div.querySelector('[data-open]');
+ if(!r.fileId)open.disabled=true;
+ open.onclick=async()=>{
+ const f=await getFile(r.id);
+ if(!f){alert('لم نعثر على المرفق.');return}
+ const url=URL.createObjectURL(f);
+ window.open(url,'_blank');
+ };
+ div.querySelector('[data-print]').onclick=()=>{
+ const w=window.open('','_blank');
+ if(!w){alert('اسمحي بفتح نافذة الطباعة.');return}
+ w.document.write('<html dir="rtl"><meta charset="UTF-8"><title>'+esc(r.title)+'</title><body style="font-family:Tahoma;padding:25px;line-height:2"><h2>'+esc(r.title)+'</h2><h3>'+esc(r.category)+'</h3><p><b>الأدوات:</b><br>'+esc(r.tools)+'</p><p><b>الخطوات:</b><br>'+esc(r.steps)+'</p><p><b>النتائج:</b><br>'+esc(r.results)+'</p><hr>مخبر سراج العلمي - Amel Keddachi</body></html>');
+ w.document.close();
+ w.print();
+ };
+ div.querySelector('[data-delete]').onclick=async()=>{
+ if(confirm('حذف هذه التجربة؟')){
+ experiments=experiments.filter(x=>x.id!==r.id);
+ await deleteFile(r.id);
+ save(EXP_KEY,experiments);
+ renderExperiments();
+ }
+ };
+ box.appendChild(div);
+ }
+}
+
+/* محاكاة المكثفة */
+const R=document.getElementById('resistance');
+const C=document.getElementById('capacitance');
+const E=document.getElementById('voltage');
+const mode=document.getElementById('simMode');
+const time=document.getElementById('timeRange');
+const canvas=document.getElementById('graph');
+const ctx=canvas.getContext('2d');
+
+function calculate(){
+ let resistance=Math.max(.1,Number(R.value)||10);
+ let capacitance=Math.max(.1,Number(C.value)||100);
+ let voltage=Math.max(0,Number(E.value)||9);
+ let tau=resistance*capacitance/1000;
+ let t=Number(time.value);
+ let factor=1-Math.exp(-t);
+ let uc=mode.value==='charge'
+ ?voltage*factor
+ :voltage*Math.exp(-t);
+ let q=capacitance*uc;
+ document.getElementById('timeLabel').textContent=t.toFixed(1);
+ document.getElementById('tauResult').textContent=tau.toFixed(3)+' ثانية';
+ document.getElementById('ucResult').textContent=uc.toFixed(3)+' V';
+ document.getElementById('qResult').textContent=q.toFixed(3)+' µC';
+
+ document.getElementById('simExplanation').textContent=
+ mode.value==='charge'
+ ?'أثناء الشحن يرتفع توتر المكثفة تدريجياً ويقترب من توتر المولد.'
+ :'أثناء التفريغ ينخفض توتر المكثفة تدريجياً ويقترب من الصفر.';
+
+ drawGraph(voltage,t);
+}
+function drawGraph(voltage,current){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ const left=55,top=20,right=canvas.width-20,bottom=canvas.height-35;
+ const width=right-left,height=bottom-top;
+ ctx.strokeStyle='#aab9c8';
+ ctx.lineWidth=1;
+ ctx.beginPath();
+ ctx.moveTo(left,top);
+ ctx.lineTo(left,bottom);
+ ctx.lineTo(right,bottom);
+ ctx.stroke();
+
+ ctx.fillStyle='#203247';
+ ctx.font='15px Tahoma';
+ ctx.fillText('Uc (V)',5,18);
+ ctx.fillText('الزمن',right-35,bottom+25);
+ ctx.fillText(voltage.toFixed(1),10,top+5);
+ ctx.fillText('0',25,bottom+4);
+
+ ctx.strokeStyle='#245786';
+ ctx.lineWidth=3;
+ ctx.beginPath();
+ for(let i=0;i<=150;i++){
+ let t=5*i/150;
+ let y=mode.value==='charge'
+ ?voltage*(1-Math.exp(-t))
+ :voltage*Math.exp(-t);
+ let x=left+width*i/150;
+ let py=bottom-height*(y/(voltage||1));
+ if(i===0)ctx.moveTo(x,py);
+ else ctx.lineTo(x,py);
+ }
+ ctx.stroke();
+
+ let x=left+width*current/5;
+ let yv=mode.value==='charge'
+ ?voltage*(1-Math.exp(-current))
+ :voltage*Math.exp(-current);
+ let py=bottom-height*(yv/(voltage||1));
+ ctx.fillStyle='#c65353';
+ ctx.beginPath();
+ ctx.arc(x,py,6,0,Math.PI*2);
+ ctx.fill();
+}
+[R,C,E,mode,time].forEach(el=>el.addEventListener('input',calculate));
+document.getElementById('resetSim').onclick=()=>{
+ time.value=0;
+ calculate();
+};
 updateStats();
+renderExperiments();
+calculate();
 </script>
 </body>
 </html>
